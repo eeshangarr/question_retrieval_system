@@ -34,10 +34,10 @@ There is a text input field where a user can submit a query and upon submission 
 
 ### Clone the Repository
 
-Clone the local repository to your local machine: 
+Clone the local repository to your local machine: <br>
 `git clone https://github.com/eeshangarr/question_retrieval_system`
 
-Navigate to the project directory:
+Navigate to the project directory: <br>
 `cd question_retrieval_system`
 
 ### Python Installation  
