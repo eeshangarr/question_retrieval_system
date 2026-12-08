@@ -35,10 +35,31 @@ There is a text input field where a user can submit a query and upon submission 
 ### Clone the Repository
 
 Clone the local repository to your local machine: 
-`git clone <repository-url>`
+`git clone https://github.com/eeshangarr/question_retrieval_system`
 
 Navigate to the project directory:
-`cd <repository-directory>`
+`cd question_retrieval_system`
+
+### Python Installation  
+
+#### Do you have Python installed?
+
+Before running the application, make sure that Python 3 is installed on your system.
+
+Run:
+`python --version` or `python3 --version`
+
+If Python is installed, the command will display its version number. Otherwise, follow the instructions below to download Python to your system.
+
+#### Install Python
+
+Download Python from the official website: https://www.python.org/downloads/
+
+Select the appropriate download according to your system and follow the instructions.
+
+You can verify installation by reopening the terminal and running: 
+
+`python --version` or `python3 --version`
 
 ### Install Pyserini
 
