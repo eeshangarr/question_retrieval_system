@@ -24,7 +24,17 @@ upload_id = uuid.uuid4()
 
 with st.form("notes_upload", clear_on_submit = True):
     files = st.file_uploader("Upload your notes: ", accept_multiple_files = True, type = ["txt"])
+    label = "How would you like to practice?"
+    options = ("Topic-Based Practice", "Random Practice")
+    practice_type = st.selectbox(label, options)
+    top_k = st.slider(label = "How many questions would you like to practice?", min_value = 1, max_value = 20)
+    st.session_state["practice_type"] = practice_type
+    st.session_state["top_k"] = top_k 
     submitted = st.form_submit_button("Submit")
+
+with st.expander("I'm not sure how I'd like to practice."):
+    st.write("**Topic-Based Practice** allows you to retrieve questions based on a specific topic.")
+    st.write("**Random Practice** allows you retrieve a random selection of questions from your notes.")
 
 if len(files) > 0 and submitted:
     st.success("Your files were uploaded succesfully!") 
@@ -67,9 +77,6 @@ if len(files) > 0 and submitted:
 
                 with open(f"./jsons/doc{j}.json", "w", encoding = "utf-8") as file:
                     json.dump(data, file, indent = 4)
-
-    print(f"id: {id}")
-    print(f"index_path in ui.py: {index_path}")
 
     command = [
             "python", "-m", "pyserini.index.lucene", 
