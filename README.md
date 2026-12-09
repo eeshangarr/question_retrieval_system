@@ -15,7 +15,7 @@ To read upload files, the software reads each pair of lines, or question-answer 
 
 ### Query Processing and Retrieval
 
-For query retrieval, the software uses Pyserini’s LuceneSearcher. It searches the Lucene index when a user submits a query. It retrieves matching documents and ranks them using BM25. 
+For query retrieval, the software uses Pyserini’s LuceneSearcher. It searches the Lucene index when a user submits a query. It retrieves matching documents and ranks them using BM25.  
 
 Note: The system tracks the document ID and BM25 score for each retrieved document to provide a measure of retrieval effectiveness.
 
@@ -94,9 +94,17 @@ Streamlit will start a local web server where you can access the application.
 2. Ensure your documents are in `.txt` format and follow the required question-and-answer structure. Each question and answer pair must be separated by a blank line. 
   - You can use the documents in the `examples` directory if you do not have any documents.
 
-3. Upload your documents using the file uploader on the upload page. Afterwards, select submit. 
+3. Upload your documents using the file uploader on the upload page. 
 
-4. After hitting submit, you will be navigated to the chat page. Here you can enter a query related to your notes and the system will return the relevant practice questions, a text field to enter your answers, and an expandable section containing the correct answers.
+4. Select how you would like to practice. There are two options: topic-based practice and random practice.
+
+5. Select the amount of questions you want to practice using the slider. 
+
+6. Hit the submit button.
+
+7. After hitting submit, you will be directed to one of two pages:
+- Topic-Based Practice: Here, you can enter a query related to your notes. It will return the relevant practice questions, a text field to enter your answers, and an expandable section containing the correct answers.
+- Random Practice: Here, you will see random practice questions from your notes, a text field to enter your answers, and an expandable section containing the correct answers.
 
 
 
